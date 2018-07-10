@@ -9,4 +9,4 @@ https://github.com/parserpro/fantlab_pub/wiki/%D0%9A%D0%BE%D0%B4-%D0%B2-%D0%BC%D
 
 
 Внешние ссылки
-* [Документация по API](https://github.com/kenrube/Fantlab-API)
+* [Документация по API](https://github.com/Fantlab/Fantlab-API)
