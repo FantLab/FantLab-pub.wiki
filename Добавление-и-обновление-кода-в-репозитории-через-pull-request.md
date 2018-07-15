@@ -1,3 +1,5 @@
+### Отправления запросов на изменения из своего форка
+
 1. Сделайте форк проекта в свой github-аккаунт - кнопка Fork на странице искомого репозитория - https://github.com/FantLab/fantlab_pub
 
 2. Внесите необходимые изменения в код и сделайте commit  
@@ -8,3 +10,23 @@
 по теме:
 * [Creating a pull request - документация GitHub](https://help.github.com/articles/creating-a-pull-request/)
 * [Как сделать свой первый Pull Request](https://rustycrate.ru/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0/2016/03/07/contributing.html)
+
+
+### Про поддержку актуальности форка
+для обновление своего форка от репозитория-родителя нужно добавить ветку коренного рекозитория и обновить его.
+```
+git remote add upstream https://github.com/FantlLab/fantlab_pub.gi
+git fetch upstream
+```
+
+после чего мержим с нашей текущей веткой
+```
+git merge upstream/master
+```
+и т.д.  
+
+Есть вариант и делать это через веб-инетерфейс гитхаба - через тот же механиз что пул-реквест, но в обратную сторону.
+
+по теме:
+* [Синхронизация fork-a на github с основным репозиторием](https://medium.com/@shanhaichik/%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-fork-a-%D0%BD%D0%B0-github-%D1%81-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%BC-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B5%D0%BC-47565bd37385)
+* [Обновление форка через интерфейс GitHub](http://bpteam.net/blog/2016/01/12/%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%BE%D1%80%D0%BA%D0%B0-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%80%D0%B8%D1%8F-%D1%87%D0%B5%D1%80%D0%B5/)
